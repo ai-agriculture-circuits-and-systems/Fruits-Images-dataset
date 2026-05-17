@@ -1,0 +1,49 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "raw_yolo",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000149,
+      "width": 540,
+      "height": 675,
+      "file_name": "3536fe16-ad10-473a-afd4-4129e54dda31___18_Orange.jpg",
+      "size": 66450,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "18_Orange.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000188,
+      "image_id": 1000000149,
+      "category_id": 2000000011,
+      "segmentation": [],
+      "area": 159558.0,
+      "bbox": [
+        85,
+        191,
+        406,
+        393
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000011,
+      "name": "orange",
+      "supercategory": "fruit"
+    }
+  ]
+}

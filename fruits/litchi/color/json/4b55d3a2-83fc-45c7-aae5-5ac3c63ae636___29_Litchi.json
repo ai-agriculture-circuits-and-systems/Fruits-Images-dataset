@@ -1,0 +1,49 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "raw_yolo",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000082,
+      "width": 564,
+      "height": 416,
+      "file_name": "4b55d3a2-83fc-45c7-aae5-5ac3c63ae636___29_Litchi.jpg",
+      "size": 34798,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "29_Litchi.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000101,
+      "image_id": 1000000082,
+      "category_id": 2000000009,
+      "segmentation": [],
+      "area": 78948.0,
+      "bbox": [
+        275,
+        23,
+        258,
+        306
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000009,
+      "name": "litchi",
+      "supercategory": "fruit"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "raw_yolo",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000081,
+      "width": 612,
+      "height": 407,
+      "file_name": "1285f469-015e-4ea2-9de5-e72d3769f7ad___03_Hog Pulm.jpg",
+      "size": 70058,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "03_Hog Pulm.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000100,
+      "image_id": 1000000081,
+      "category_id": 2000000006,
+      "segmentation": [],
+      "area": 16912.0,
+      "bbox": [
+        203,
+        129,
+        151,
+        112
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000006,
+      "name": "hogpulm",
+      "supercategory": "fruit"
+    }
+  ]
+}

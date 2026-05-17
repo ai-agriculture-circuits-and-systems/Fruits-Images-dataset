@@ -1,0 +1,80 @@
+[
+  {
+    "object_id": 0,
+    "label_id": 0,
+    "keyboard_shortcut": "0",
+    "object_name": "background"
+  },
+  {
+    "object_id": 1,
+    "label_id": 1,
+    "keyboard_shortcut": "1",
+    "object_name": "apple"
+  },
+  {
+    "object_id": 2,
+    "label_id": 2,
+    "keyboard_shortcut": "2",
+    "object_name": "banana"
+  },
+  {
+    "object_id": 3,
+    "label_id": 3,
+    "keyboard_shortcut": "3",
+    "object_name": "grapes"
+  },
+  {
+    "object_id": 4,
+    "label_id": 4,
+    "keyboard_shortcut": "4",
+    "object_name": "guava"
+  },
+  {
+    "object_id": 5,
+    "label_id": 5,
+    "keyboard_shortcut": "5",
+    "object_name": "hogplum"
+  },
+  {
+    "object_id": 6,
+    "label_id": 6,
+    "keyboard_shortcut": "6",
+    "object_name": "hogpulm"
+  },
+  {
+    "object_id": 7,
+    "label_id": 7,
+    "keyboard_shortcut": "7",
+    "object_name": "jackfruit"
+  },
+  {
+    "object_id": 8,
+    "label_id": 8,
+    "keyboard_shortcut": "8",
+    "object_name": "lichi"
+  },
+  {
+    "object_id": 9,
+    "label_id": 9,
+    "keyboard_shortcut": "9",
+    "object_name": "litchi"
+  },
+  {
+    "object_id": 10,
+    "label_id": 10,
+    "keyboard_shortcut": "10",
+    "object_name": "mango"
+  },
+  {
+    "object_id": 11,
+    "label_id": 11,
+    "keyboard_shortcut": "11",
+    "object_name": "orange"
+  },
+  {
+    "object_id": 12,
+    "label_id": 12,
+    "keyboard_shortcut": "12",
+    "object_name": "papaya"
+  }
+]

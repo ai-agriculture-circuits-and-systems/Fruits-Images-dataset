@@ -1,0 +1,49 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "raw_yolo",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000265,
+      "width": 259,
+      "height": 194,
+      "file_name": "d1f8382e-c264-40e6-ae5a-a6f0bfeb59b8___31_Jackfruit.jpg",
+      "size": 11723,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "31_Jackfruit.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000340,
+      "image_id": 1000000265,
+      "category_id": 2000000007,
+      "segmentation": [],
+      "area": 18125.0,
+      "bbox": [
+        134,
+        33,
+        125,
+        145
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000007,
+      "name": "jackfruit",
+      "supercategory": "fruit"
+    }
+  ]
+}

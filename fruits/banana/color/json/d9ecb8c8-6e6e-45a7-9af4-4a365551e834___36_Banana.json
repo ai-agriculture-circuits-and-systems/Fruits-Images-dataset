@@ -1,0 +1,49 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "raw_yolo",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000351,
+      "width": 4000,
+      "height": 6000,
+      "file_name": "d9ecb8c8-6e6e-45a7-9af4-4a365551e834___36_Banana.jpg",
+      "size": 3622239,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "36_Banana.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000436,
+      "image_id": 1000000351,
+      "category_id": 2000000002,
+      "segmentation": [],
+      "area": 191580.0,
+      "bbox": [
+        1708,
+        1566,
+        465,
+        412
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000002,
+      "name": "banana",
+      "supercategory": "fruit"
+    }
+  ]
+}

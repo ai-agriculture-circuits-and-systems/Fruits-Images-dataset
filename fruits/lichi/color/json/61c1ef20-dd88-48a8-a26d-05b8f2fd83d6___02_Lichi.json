@@ -1,0 +1,49 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "raw_yolo",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000308,
+      "width": 612,
+      "height": 408,
+      "file_name": "61c1ef20-dd88-48a8-a26d-05b8f2fd83d6___02_Lichi.jpg",
+      "size": 33286,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "02_Lichi.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000393,
+      "image_id": 1000000308,
+      "category_id": 2000000008,
+      "segmentation": [],
+      "area": 30618.0,
+      "bbox": [
+        64,
+        164,
+        189,
+        162
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000008,
+      "name": "lichi",
+      "supercategory": "fruit"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "raw_yolo",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000283,
+      "width": 600,
+      "height": 900,
+      "file_name": "1aa19dec-5567-4c24-bf7d-dc79c8241aad___05_Papaya.jpg",
+      "size": 38268,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "05_Papaya.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000361,
+      "image_id": 1000000283,
+      "category_id": 2000000012,
+      "segmentation": [],
+      "area": 58743.0,
+      "bbox": [
+        9,
+        325,
+        321,
+        183
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000012,
+      "name": "papaya",
+      "supercategory": "fruit"
+    }
+  ]
+}

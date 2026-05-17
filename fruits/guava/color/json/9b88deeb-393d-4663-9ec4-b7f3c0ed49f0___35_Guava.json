@@ -1,0 +1,49 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "raw_yolo",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000342,
+      "width": 612,
+      "height": 408,
+      "file_name": "9b88deeb-393d-4663-9ec4-b7f3c0ed49f0___35_Guava.jpg",
+      "size": 33564,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "35_Guava.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000427,
+      "image_id": 1000000342,
+      "category_id": 2000000004,
+      "segmentation": [],
+      "area": 25217.0,
+      "bbox": [
+        72,
+        124,
+        151,
+        167
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000004,
+      "name": "guava",
+      "supercategory": "fruit"
+    }
+  ]
+}

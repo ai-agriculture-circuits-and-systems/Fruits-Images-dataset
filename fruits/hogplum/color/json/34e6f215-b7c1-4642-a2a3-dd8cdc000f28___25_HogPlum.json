@@ -1,0 +1,49 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "raw_yolo",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000091,
+      "width": 564,
+      "height": 616,
+      "file_name": "34e6f215-b7c1-4642-a2a3-dd8cdc000f28___25_HogPlum.jpg",
+      "size": 57855,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "25_HogPlum.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000111,
+      "image_id": 1000000091,
+      "category_id": 2000000005,
+      "segmentation": [],
+      "area": 85484.0,
+      "bbox": [
+        131,
+        227,
+        301,
+        284
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000005,
+      "name": "hogplum",
+      "supercategory": "fruit"
+    }
+  ]
+}

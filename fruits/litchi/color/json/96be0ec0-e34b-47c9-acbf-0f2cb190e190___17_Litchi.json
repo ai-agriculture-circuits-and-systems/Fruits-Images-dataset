@@ -1,0 +1,114 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "raw_yolo",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000008,
+      "width": 563,
+      "height": 751,
+      "file_name": "96be0ec0-e34b-47c9-acbf-0f2cb190e190___17_Litchi.jpg",
+      "size": 75237,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "17_Litchi.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000008,
+      "image_id": 1000000008,
+      "category_id": 2000000009,
+      "segmentation": [],
+      "area": 40337.0,
+      "bbox": [
+        261,
+        65,
+        193,
+        209
+      ]
+    },
+    {
+      "id": 3000000009,
+      "image_id": 1000000008,
+      "category_id": 2000000009,
+      "segmentation": [],
+      "area": 31450.0,
+      "bbox": [
+        393,
+        392,
+        170,
+        185
+      ]
+    },
+    {
+      "id": 3000000010,
+      "image_id": 1000000008,
+      "category_id": 2000000009,
+      "segmentation": [],
+      "area": 36575.0,
+      "bbox": [
+        230,
+        572,
+        209,
+        175
+      ]
+    },
+    {
+      "id": 3000000011,
+      "image_id": 1000000008,
+      "category_id": 2000000009,
+      "segmentation": [],
+      "area": 36256.0,
+      "bbox": [
+        2,
+        360,
+        176,
+        206
+      ]
+    },
+    {
+      "id": 3000000012,
+      "image_id": 1000000008,
+      "category_id": 2000000009,
+      "segmentation": [],
+      "area": 42408.0,
+      "bbox": [
+        4,
+        42,
+        171,
+        248
+      ]
+    },
+    {
+      "id": 3000000013,
+      "image_id": 1000000008,
+      "category_id": 2000000009,
+      "segmentation": [],
+      "area": 22842.0,
+      "bbox": [
+        7,
+        603,
+        162,
+        141
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000009,
+      "name": "litchi",
+      "supercategory": "fruit"
+    }
+  ]
+}

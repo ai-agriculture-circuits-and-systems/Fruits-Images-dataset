@@ -1,0 +1,62 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "raw_yolo",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000165,
+      "width": 426,
+      "height": 640,
+      "file_name": "e8072d19-ce8e-429d-8353-d84c45bdd31e___19_Mango.jpg",
+      "size": 28901,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "19_Mango.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000205,
+      "image_id": 1000000165,
+      "category_id": 2000000010,
+      "segmentation": [],
+      "area": 81153.0,
+      "bbox": [
+        174,
+        69,
+        213,
+        381
+      ]
+    },
+    {
+      "id": 3000000206,
+      "image_id": 1000000165,
+      "category_id": 2000000010,
+      "segmentation": [],
+      "area": 71175.0,
+      "bbox": [
+        41,
+        265,
+        219,
+        325
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000010,
+      "name": "mango",
+      "supercategory": "fruit"
+    }
+  ]
+}

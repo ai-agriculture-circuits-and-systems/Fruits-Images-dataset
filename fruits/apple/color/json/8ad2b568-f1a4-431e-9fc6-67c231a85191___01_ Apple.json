@@ -1,0 +1,49 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "raw_yolo",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000163,
+      "width": 760,
+      "height": 452,
+      "file_name": "8ad2b568-f1a4-431e-9fc6-67c231a85191___01_ Apple.jpg",
+      "size": 217338,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "01_ Apple.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000203,
+      "image_id": 1000000163,
+      "category_id": 2000000001,
+      "segmentation": [],
+      "area": 29750.0,
+      "bbox": [
+        122,
+        159,
+        175,
+        170
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000001,
+      "name": "apple",
+      "supercategory": "fruit"
+    }
+  ]
+}

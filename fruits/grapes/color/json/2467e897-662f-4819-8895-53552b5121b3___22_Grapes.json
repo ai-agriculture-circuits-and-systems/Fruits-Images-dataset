@@ -1,0 +1,75 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "raw_yolo",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000170,
+      "width": 564,
+      "height": 765,
+      "file_name": "2467e897-662f-4819-8895-53552b5121b3___22_Grapes.jpg",
+      "size": 75342,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "22_Grapes.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000211,
+      "image_id": 1000000170,
+      "category_id": 2000000003,
+      "segmentation": [],
+      "area": 186120.0,
+      "bbox": [
+        202,
+        72,
+        330,
+        564
+      ]
+    },
+    {
+      "id": 3000000212,
+      "image_id": 1000000170,
+      "category_id": 2000000003,
+      "segmentation": [],
+      "area": 3392.0,
+      "bbox": [
+        389,
+        556,
+        53,
+        64
+      ]
+    },
+    {
+      "id": 3000000213,
+      "image_id": 1000000170,
+      "category_id": 2000000003,
+      "segmentation": [],
+      "area": 3481.0,
+      "bbox": [
+        341,
+        148,
+        59,
+        59
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000003,
+      "name": "grapes",
+      "supercategory": "fruit"
+    }
+  ]
+}

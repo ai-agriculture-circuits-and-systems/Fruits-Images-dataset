@@ -1,0 +1,88 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "standardization",
+    "source": "raw_yolo",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1000000217,
+      "width": 302,
+      "height": 403,
+      "file_name": "d7d809a9-4072-4e4b-b2ea-7240a9405738___23_HogPlum.jpg",
+      "size": 27520,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "23_HogPlum.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000274,
+      "image_id": 1000000217,
+      "category_id": 2000000005,
+      "segmentation": [],
+      "area": 7752.0,
+      "bbox": [
+        96,
+        240,
+        76,
+        102
+      ]
+    },
+    {
+      "id": 3000000275,
+      "image_id": 1000000217,
+      "category_id": 2000000005,
+      "segmentation": [],
+      "area": 7236.0,
+      "bbox": [
+        180,
+        243,
+        67,
+        108
+      ]
+    },
+    {
+      "id": 3000000276,
+      "image_id": 1000000217,
+      "category_id": 2000000005,
+      "segmentation": [],
+      "area": 7776.0,
+      "bbox": [
+        97,
+        91,
+        72,
+        108
+      ]
+    },
+    {
+      "id": 3000000277,
+      "image_id": 1000000217,
+      "category_id": 2000000005,
+      "segmentation": [],
+      "area": 7770.0,
+      "bbox": [
+        174,
+        69,
+        70,
+        111
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000005,
+      "name": "hogplum",
+      "supercategory": "fruit"
+    }
+  ]
+}

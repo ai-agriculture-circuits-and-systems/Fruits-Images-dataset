@@ -1,0 +1,1101 @@
+{
+  "info": {
+    "description": "Fruits Images Dataset_Object Detection (standardized)",
+    "version": "1.0"
+  },
+  "images": [
+    {
+      "id": 1000000272,
+      "width": 564,
+      "height": 564,
+      "file_name": "18470982-24ca-4124-a916-67631e428053___19_Jackfruit.jpg"
+    },
+    {
+      "id": 1000000273,
+      "width": 456,
+      "height": 456,
+      "file_name": "828cec7f-e65f-46a3-9cf9-bf96fab11f2b___16_Apple.jpg"
+    },
+    {
+      "id": 1000000274,
+      "width": 612,
+      "height": 612,
+      "file_name": "4dc793fd-6e4e-4a72-9515-cd37b9fba299___05_ Apple.jpg"
+    },
+    {
+      "id": 1000000275,
+      "width": 564,
+      "height": 564,
+      "file_name": "ce35b2bb-a224-4ea4-9334-539506ba092f___20_Guava.jpg"
+    },
+    {
+      "id": 1000000276,
+      "width": 600,
+      "height": 400,
+      "file_name": "e06e0d4c-ddc4-4c59-9b1d-9c643fa17266___07_Guava.jpeg"
+    },
+    {
+      "id": 1000000277,
+      "width": 563,
+      "height": 617,
+      "file_name": "855d9cf4-0e10-43c7-94b1-5020997fde7e___28_HogPlum.jpg"
+    },
+    {
+      "id": 1000000278,
+      "width": 564,
+      "height": 423,
+      "file_name": "cb955690-61e2-4197-a4e9-70ff2cb585a2___24_Jackfruit.jpg"
+    },
+    {
+      "id": 1000000279,
+      "width": 1440,
+      "height": 960,
+      "file_name": "375b8837-4ec7-4e87-99d6-181ea23a1d59___03_Grapes.jpg"
+    },
+    {
+      "id": 1000000280,
+      "width": 563,
+      "height": 370,
+      "file_name": "6c4c917e-0aa4-4b22-b107-6e9c9e53b916___14_Jackfruit.jpg"
+    },
+    {
+      "id": 1000000281,
+      "width": 564,
+      "height": 752,
+      "file_name": "4d1e6562-f30e-4a0b-9e42-0b85459de3ee___18_Litchi.jpg"
+    },
+    {
+      "id": 1000000282,
+      "width": 564,
+      "height": 902,
+      "file_name": "485c3609-8ed8-43f9-8d43-ac5499153ff0___19_Guava.jpg"
+    },
+    {
+      "id": 1000000283,
+      "width": 600,
+      "height": 900,
+      "file_name": "1aa19dec-5567-4c24-bf7d-dc79c8241aad___05_Papaya.jpg"
+    },
+    {
+      "id": 1000000284,
+      "width": 564,
+      "height": 423,
+      "file_name": "36a9fb4c-8b5c-4957-8242-c9430d231cb2___20_HogPlum.jpg"
+    },
+    {
+      "id": 1000000285,
+      "width": 3295,
+      "height": 4579,
+      "file_name": "3e537707-321e-4e47-bec2-e0594d3d7277___31_Mango.jpg"
+    },
+    {
+      "id": 1000000286,
+      "width": 612,
+      "height": 408,
+      "file_name": "52b8e439-746e-4d9b-a9ea-c59ca4927e2d___32_HogPlum.jpg"
+    },
+    {
+      "id": 1000000287,
+      "width": 534,
+      "height": 800,
+      "file_name": "7e759b86-87f7-4ac7-a886-f11bcf706c46___18_Grapes.jpg"
+    },
+    {
+      "id": 1000000288,
+      "width": 511,
+      "height": 906,
+      "file_name": "4b4bb546-d46d-4464-bd0f-bc4e89a6a0e7___12_Apple.jpg"
+    },
+    {
+      "id": 1000000289,
+      "width": 600,
+      "height": 400,
+      "file_name": "b946b303-80dc-48b9-a6c2-8826f739c690___08_Papaya.jpeg"
+    },
+    {
+      "id": 1000000290,
+      "width": 564,
+      "height": 848,
+      "file_name": "89f5e955-03bc-457b-9be2-f85dd538316a___30_Jackfruit.jpg"
+    },
+    {
+      "id": 1000000291,
+      "width": 430,
+      "height": 415,
+      "file_name": "fe1a2ffc-4efb-498c-9272-8a0c543dad9b___18_HogPlum.jpg"
+    },
+    {
+      "id": 1000000292,
+      "width": 3024,
+      "height": 4032,
+      "file_name": "50abbb3d-834e-4d6a-bdfc-6e32be1fe237___31_Banana.jpg"
+    },
+    {
+      "id": 1000000293,
+      "width": 545,
+      "height": 360,
+      "file_name": "36981341-0cb2-49f4-8caf-1ec50cf8eed2___09_Banana.jpg"
+    },
+    {
+      "id": 1000000294,
+      "width": 600,
+      "height": 831,
+      "file_name": "2f0ebd25-295c-4061-a188-14ac968e3615___01_Guava.jpeg"
+    },
+    {
+      "id": 1000000295,
+      "width": 564,
+      "height": 748,
+      "file_name": "1d69f3b6-189b-4eb0-b569-9ed2f701a775___15_Grapes.jpg"
+    },
+    {
+      "id": 1000000296,
+      "width": 564,
+      "height": 752,
+      "file_name": "16d5fcec-7642-4145-8035-fb3fff11aa58___23_Papaya.jpg"
+    },
+    {
+      "id": 1000000297,
+      "width": 500,
+      "height": 670,
+      "file_name": "ad718b49-6b82-4ebb-acb8-3ae7fa7f2a98___12_Grapes.jpg"
+    },
+    {
+      "id": 1000000298,
+      "width": 564,
+      "height": 705,
+      "file_name": "061d5e47-b937-4d65-8ed2-b010932fa02a___22_HogPlum.jpg"
+    },
+    {
+      "id": 1000000299,
+      "width": 640,
+      "height": 360,
+      "file_name": "cb227de8-1f01-4da5-8310-5cb106f9d08c___32_Guava.jpg"
+    },
+    {
+      "id": 1000000300,
+      "width": 640,
+      "height": 360,
+      "file_name": "f6608551-5428-48a0-a65a-91e783b45b57___11_Banana.jpg"
+    },
+    {
+      "id": 1000000301,
+      "width": 300,
+      "height": 379,
+      "file_name": "96f4c6a9-f35d-40ea-a8b4-a0c0be439414___29_Mango.jpg"
+    },
+    {
+      "id": 1000000302,
+      "width": 600,
+      "height": 437,
+      "file_name": "0c9f8263-1017-4fdf-b702-e0b98c8bc2de___02_Guava.jpeg"
+    },
+    {
+      "id": 1000000303,
+      "width": 564,
+      "height": 1002,
+      "file_name": "6246eb9d-c7a6-4e0e-91b8-dfcbc1824863___26_Orange.jpg"
+    },
+    {
+      "id": 1000000304,
+      "width": 563,
+      "height": 923,
+      "file_name": "7c518cf8-d74a-430f-ab62-db8bbb97e4d5___12_Papaya.jpg"
+    },
+    {
+      "id": 1000000305,
+      "width": 612,
+      "height": 404,
+      "file_name": "6e6cb970-7fa0-4743-946a-ee76544a89d0___12_Banana.jpg"
+    },
+    {
+      "id": 1000000306,
+      "width": 225,
+      "height": 225,
+      "file_name": "b30858c1-4f90-40eb-906f-8fd4c5810e78___05_Mango.jpg"
+    },
+    {
+      "id": 1000000307,
+      "width": 183,
+      "height": 275,
+      "file_name": "38c57aac-e61b-4518-9225-47eeb3f62d0f___02_Jackfruit.jpg"
+    },
+    {
+      "id": 1000000308,
+      "width": 612,
+      "height": 408,
+      "file_name": "61c1ef20-dd88-48a8-a26d-05b8f2fd83d6___02_Lichi.jpg"
+    },
+    {
+      "id": 1000000309,
+      "width": 500,
+      "height": 750,
+      "file_name": "c904eaf1-fd5a-49f6-a8d8-671a941ad5e0___22_Litchi.jpg"
+    },
+    {
+      "id": 1000000310,
+      "width": 612,
+      "height": 370,
+      "file_name": "c7dbaf54-cf41-49c5-83b1-96578977e19c___31_Guava.jpg"
+    },
+    {
+      "id": 1000000311,
+      "width": 612,
+      "height": 393,
+      "file_name": "01f81514-b857-4591-b743-e4d450b0bf5f___05_Hog Pulm.jpg"
+    },
+    {
+      "id": 1000000312,
+      "width": 564,
+      "height": 454,
+      "file_name": "1fbef5fc-aa9e-4552-ac9f-fee6aecb74a1___28_Papaya.jpg"
+    },
+    {
+      "id": 1000000313,
+      "width": 999,
+      "height": 796,
+      "file_name": "a6271a7b-0c54-46ed-943f-d43e0e4b7900___06_Grapes.jpeg"
+    },
+    {
+      "id": 1000000314,
+      "width": 1300,
+      "height": 956,
+      "file_name": "2f1dad71-47ee-4c75-9f07-857109eb9a81___08_Banana.jpg"
+    },
+    {
+      "id": 1000000315,
+      "width": 564,
+      "height": 705,
+      "file_name": "fe0274db-d6c2-438d-bdb9-0a69c5b862a7___12_HogPlum.jpg"
+    },
+    {
+      "id": 1000000316,
+      "width": 563,
+      "height": 851,
+      "file_name": "a28ad94c-3ca3-49c5-91e7-559da4420eb5___13_Jackfruit.jpg"
+    },
+    {
+      "id": 1000000317,
+      "width": 512,
+      "height": 768,
+      "file_name": "7e1f1221-a312-4eb5-97d2-158b7f639d99___15_Apple.jpg"
+    },
+    {
+      "id": 1000000318,
+      "width": 780,
+      "height": 438,
+      "file_name": "e9f29628-3440-4a11-a886-46ded56fdd42___02_Grapes.jpg"
+    },
+    {
+      "id": 1000000319,
+      "width": 4000,
+      "height": 6000,
+      "file_name": "2d3b305b-7222-4916-862a-9da627f8b4d4___06_Mango.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3000000348,
+      "image_id": 1000000272,
+      "category_id": 2000000007,
+      "bbox": [
+        258,
+        41,
+        115,
+        216
+      ],
+      "area": 24840.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000349,
+      "image_id": 1000000272,
+      "category_id": 2000000007,
+      "bbox": [
+        121,
+        96,
+        165,
+        385
+      ],
+      "area": 63525.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000350,
+      "image_id": 1000000272,
+      "category_id": 2000000007,
+      "bbox": [
+        382,
+        114,
+        131,
+        367
+      ],
+      "area": 48077.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000351,
+      "image_id": 1000000273,
+      "category_id": 2000000001,
+      "bbox": [
+        52,
+        94,
+        287,
+        332
+      ],
+      "area": 95284.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000352,
+      "image_id": 1000000274,
+      "category_id": 2000000001,
+      "bbox": [
+        98,
+        215,
+        141,
+        231
+      ],
+      "area": 32571.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000353,
+      "image_id": 1000000275,
+      "category_id": 2000000004,
+      "bbox": [
+        210,
+        215,
+        217,
+        228
+      ],
+      "area": 49476.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000354,
+      "image_id": 1000000276,
+      "category_id": 2000000004,
+      "bbox": [
+        133,
+        196,
+        331,
+        152
+      ],
+      "area": 50312.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000355,
+      "image_id": 1000000277,
+      "category_id": 2000000005,
+      "bbox": [
+        16,
+        14,
+        502,
+        590
+      ],
+      "area": 296180.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000356,
+      "image_id": 1000000278,
+      "category_id": 2000000007,
+      "bbox": [
+        9,
+        2,
+        533,
+        311
+      ],
+      "area": 165763.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000357,
+      "image_id": 1000000279,
+      "category_id": 2000000003,
+      "bbox": [
+        2,
+        208,
+        1415,
+        620
+      ],
+      "area": 877300.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000358,
+      "image_id": 1000000280,
+      "category_id": 2000000007,
+      "bbox": [
+        15,
+        13,
+        548,
+        349
+      ],
+      "area": 191252.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000359,
+      "image_id": 1000000281,
+      "category_id": 2000000009,
+      "bbox": [
+        22,
+        139,
+        528,
+        578
+      ],
+      "area": 305184.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000360,
+      "image_id": 1000000282,
+      "category_id": 2000000004,
+      "bbox": [
+        55,
+        386,
+        284,
+        292
+      ],
+      "area": 82928.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000361,
+      "image_id": 1000000283,
+      "category_id": 2000000012,
+      "bbox": [
+        9,
+        325,
+        321,
+        183
+      ],
+      "area": 58743.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000362,
+      "image_id": 1000000284,
+      "category_id": 2000000005,
+      "bbox": [
+        356,
+        119,
+        164,
+        275
+      ],
+      "area": 45100.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000363,
+      "image_id": 1000000284,
+      "category_id": 2000000005,
+      "bbox": [
+        43,
+        50,
+        238,
+        225
+      ],
+      "area": 53550.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000364,
+      "image_id": 1000000284,
+      "category_id": 2000000005,
+      "bbox": [
+        7,
+        10,
+        557,
+        413
+      ],
+      "area": 230041.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000365,
+      "image_id": 1000000285,
+      "category_id": 2000000010,
+      "bbox": [
+        1992,
+        3201,
+        719,
+        729
+      ],
+      "area": 524151.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000366,
+      "image_id": 1000000286,
+      "category_id": 2000000005,
+      "bbox": [
+        99,
+        0,
+        443,
+        385
+      ],
+      "area": 170555.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000367,
+      "image_id": 1000000287,
+      "category_id": 2000000003,
+      "bbox": [
+        45,
+        51,
+        484,
+        726
+      ],
+      "area": 351384.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000368,
+      "image_id": 1000000287,
+      "category_id": 2000000003,
+      "bbox": [
+        67,
+        455,
+        239,
+        246
+      ],
+      "area": 58794.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000369,
+      "image_id": 1000000288,
+      "category_id": 2000000001,
+      "bbox": [
+        123,
+        95,
+        181,
+        203
+      ],
+      "area": 36743.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000370,
+      "image_id": 1000000289,
+      "category_id": 2000000012,
+      "bbox": [
+        427,
+        134,
+        136,
+        167
+      ],
+      "area": 22712.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000371,
+      "image_id": 1000000290,
+      "category_id": 2000000007,
+      "bbox": [
+        254,
+        388,
+        254,
+        301
+      ],
+      "area": 76454.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000372,
+      "image_id": 1000000290,
+      "category_id": 2000000007,
+      "bbox": [
+        248,
+        62,
+        221,
+        296
+      ],
+      "area": 65416.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000373,
+      "image_id": 1000000290,
+      "category_id": 2000000007,
+      "bbox": [
+        32,
+        428,
+        227,
+        324
+      ],
+      "area": 73548.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000374,
+      "image_id": 1000000291,
+      "category_id": 2000000005,
+      "bbox": [
+        4,
+        21,
+        220,
+        268
+      ],
+      "area": 58960.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000375,
+      "image_id": 1000000291,
+      "category_id": 2000000005,
+      "bbox": [
+        238,
+        6,
+        182,
+        250
+      ],
+      "area": 45500.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000376,
+      "image_id": 1000000292,
+      "category_id": 2000000002,
+      "bbox": [
+        112,
+        1302,
+        1356,
+        2221
+      ],
+      "area": 3011676.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000377,
+      "image_id": 1000000293,
+      "category_id": 2000000002,
+      "bbox": [
+        36,
+        48,
+        469,
+        263
+      ],
+      "area": 123347.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000378,
+      "image_id": 1000000294,
+      "category_id": 2000000004,
+      "bbox": [
+        311,
+        147,
+        142,
+        142
+      ],
+      "area": 20164.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000379,
+      "image_id": 1000000295,
+      "category_id": 2000000003,
+      "bbox": [
+        30,
+        30,
+        533,
+        718
+      ],
+      "area": 382694.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000380,
+      "image_id": 1000000296,
+      "category_id": 2000000012,
+      "bbox": [
+        38,
+        352,
+        216,
+        237
+      ],
+      "area": 51192.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000381,
+      "image_id": 1000000296,
+      "category_id": 2000000012,
+      "bbox": [
+        293,
+        403,
+        271,
+        259
+      ],
+      "area": 70189.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000382,
+      "image_id": 1000000297,
+      "category_id": 2000000003,
+      "bbox": [
+        222,
+        242,
+        270,
+        422
+      ],
+      "area": 113940.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000383,
+      "image_id": 1000000298,
+      "category_id": 2000000005,
+      "bbox": [
+        165,
+        397,
+        331,
+        292
+      ],
+      "area": 96652.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000384,
+      "image_id": 1000000299,
+      "category_id": 2000000004,
+      "bbox": [
+        369,
+        177,
+        120,
+        169
+      ],
+      "area": 20280.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000385,
+      "image_id": 1000000300,
+      "category_id": 2000000002,
+      "bbox": [
+        60,
+        42,
+        527,
+        267
+      ],
+      "area": 140709.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000386,
+      "image_id": 1000000301,
+      "category_id": 2000000010,
+      "bbox": [
+        42,
+        15,
+        227,
+        346
+      ],
+      "area": 78542.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000387,
+      "image_id": 1000000302,
+      "category_id": 2000000004,
+      "bbox": [
+        333,
+        145,
+        166,
+        163
+      ],
+      "area": 27058.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000388,
+      "image_id": 1000000303,
+      "category_id": 2000000011,
+      "bbox": [
+        47,
+        362,
+        483,
+        509
+      ],
+      "area": 245847.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000389,
+      "image_id": 1000000304,
+      "category_id": 2000000012,
+      "bbox": [
+        190,
+        281,
+        324,
+        363
+      ],
+      "area": 117612.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000390,
+      "image_id": 1000000305,
+      "category_id": 2000000002,
+      "bbox": [
+        67,
+        18,
+        474,
+        339
+      ],
+      "area": 160686.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000391,
+      "image_id": 1000000306,
+      "category_id": 2000000010,
+      "bbox": [
+        87,
+        74,
+        73,
+        91
+      ],
+      "area": 6643.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000392,
+      "image_id": 1000000307,
+      "category_id": 2000000007,
+      "bbox": [
+        79,
+        67,
+        96,
+        138
+      ],
+      "area": 13248.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000393,
+      "image_id": 1000000308,
+      "category_id": 2000000008,
+      "bbox": [
+        64,
+        164,
+        189,
+        162
+      ],
+      "area": 30618.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000394,
+      "image_id": 1000000309,
+      "category_id": 2000000009,
+      "bbox": [
+        78,
+        142,
+        417,
+        403
+      ],
+      "area": 168051.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000395,
+      "image_id": 1000000310,
+      "category_id": 2000000004,
+      "bbox": [
+        258,
+        153,
+        308,
+        190
+      ],
+      "area": 58520.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000396,
+      "image_id": 1000000311,
+      "category_id": 2000000006,
+      "bbox": [
+        280,
+        101,
+        86,
+        97
+      ],
+      "area": 8342.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000397,
+      "image_id": 1000000312,
+      "category_id": 2000000012,
+      "bbox": [
+        80,
+        6,
+        416,
+        448
+      ],
+      "area": 186368.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000398,
+      "image_id": 1000000313,
+      "category_id": 2000000003,
+      "bbox": [
+        202,
+        74,
+        750,
+        652
+      ],
+      "area": 489000.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000399,
+      "image_id": 1000000314,
+      "category_id": 2000000002,
+      "bbox": [
+        128,
+        61,
+        1019,
+        742
+      ],
+      "area": 756098.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000400,
+      "image_id": 1000000315,
+      "category_id": 2000000005,
+      "bbox": [
+        32,
+        116,
+        476,
+        466
+      ],
+      "area": 221816.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000401,
+      "image_id": 1000000316,
+      "category_id": 2000000007,
+      "bbox": [
+        110,
+        222,
+        392,
+        536
+      ],
+      "area": 210112.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000402,
+      "image_id": 1000000317,
+      "category_id": 2000000001,
+      "bbox": [
+        68,
+        199,
+        357,
+        381
+      ],
+      "area": 136017.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000403,
+      "image_id": 1000000318,
+      "category_id": 2000000003,
+      "bbox": [
+        303,
+        13,
+        322,
+        425
+      ],
+      "area": 136850.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3000000404,
+      "image_id": 1000000319,
+      "category_id": 2000000010,
+      "bbox": [
+        447,
+        1792,
+        2628,
+        3704
+      ],
+      "area": 9734112.0,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000001,
+      "name": "apple",
+      "supercategory": "fruit"
+    },
+    {
+      "id": 2000000002,
+      "name": "banana",
+      "supercategory": "fruit"
+    },
+    {
+      "id": 2000000003,
+      "name": "grapes",
+      "supercategory": "fruit"
+    },
+    {
+      "id": 2000000004,
+      "name": "guava",
+      "supercategory": "fruit"
+    },
+    {
+      "id": 2000000005,
+      "name": "hogplum",
+      "supercategory": "fruit"
+    },
+    {
+      "id": 2000000006,
+      "name": "hogpulm",
+      "supercategory": "fruit"
+    },
+    {
+      "id": 2000000007,
+      "name": "jackfruit",
+      "supercategory": "fruit"
+    },
+    {
+      "id": 2000000008,
+      "name": "lichi",
+      "supercategory": "fruit"
+    },
+    {
+      "id": 2000000009,
+      "name": "litchi",
+      "supercategory": "fruit"
+    },
+    {
+      "id": 2000000010,
+      "name": "mango",
+      "supercategory": "fruit"
+    },
+    {
+      "id": 2000000011,
+      "name": "orange",
+      "supercategory": "fruit"
+    },
+    {
+      "id": 2000000012,
+      "name": "papaya",
+      "supercategory": "fruit"
+    }
+  ]
+}
